@@ -5,9 +5,12 @@ Modular Audio/Video equipment that is being co-developed by a number of
 cooperating companies and individuals in the audio field,
 and is backward compatible with the Eurorack specification (aka Legacy Eurorack). 
 
-Eurorack has undergone many changes over the years, and one of the changes 
-recommended by Dave Rossum of Rossum Electro-Music (nee Emu Systems) 
-is to disconnect two of the six "Ground" signals as a circuit protection mechanism.
+Eurorack has undergone many changes over the years, as it has been deployed and used in different applications.
+For example, some Eurorack manufacturers employ 10-pin power connectors, while others employ 16-pin connectors. 
+
+One of the changes recommended by Dave Rossum of Rossum Electro-Music (nee Emu Systems) 
+when using 16-pin connectors is to disconnect two of the six "Ground" 
+signals as a circuit protection mechanism.
 ( see http://www.rossum-electro.com/uncategorized/circuit-protection/ )
 So subtle changes have already started to be made to the Eurorack "standard", 
 such as other vendors reusing the Bus CV & Gate as MIDI or other proprietary signals.
