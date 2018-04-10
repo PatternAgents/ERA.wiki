@@ -19,10 +19,10 @@ connector as MIDI data, or other perhaps proprietary signals, creating
 potential compatibility issues.
 
 The ERA specification provides a framework to support backward compatibility
-with Eurorack, while providing new  
+with Eurorack, while providing new features and capabilities.
 Like other interface standards (USB, PCI, etc.) ERA has a number of
 implementation levels (USB1.0, USB2.0, USB3.0) with increasing 
-features and capabilities.
+capabilities and costs.
 
 * ERA 1.0 Legacy Eurorack Backward Compatible  
 * ERA 2.0 Adds CV In/Out, Gate In/Out, and I2C bus
