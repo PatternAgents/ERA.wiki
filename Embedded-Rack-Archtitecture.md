@@ -12,8 +12,21 @@ One of the changes recommended by Dave Rossum of Rossum Electro-Music (nee Emu S
 when using 16-pin connectors is to disconnect two of the six "Ground" 
 signals as a circuit protection mechanism.
 ( see http://www.rossum-electro.com/uncategorized/circuit-protection/ )
-So subtle changes have already started to be made to the Eurorack "standard", 
-such as other vendors reusing the Bus CV & Gate as MIDI or other proprietary signals.
+
+So subtle changes have already been made to the Eurorack "standard", 
+such as other vendors reusing the Bus CV & Gate signals on the 16-pin power 
+connector as MIDI data, or other perhaps proprietary signals, creating
+potential compatibility issues.
+
+The ERA specification provides a framework to support backward compatibility
+with Eurorack, while providing new  
+Like other interface standards (USB, PCI, etc.) ERA has a number of
+implementation levels (USB1.0, USB2.0, USB3.0) with increasing 
+features and capabilities.
+
+* ERA 1.0 Legacy Eurorack Backward Compatible  
+* ERA 2.0 Adds CV In/Out, Gate In/Out, and I2C bus
+* ERA 3.0 Adds Layer2 Crosspoint Switch Fabric 
 
 ERA is intended to be used for more than just Modular Audio/Video equipment;
 it is also being used as the testing and development platform for a number of our
